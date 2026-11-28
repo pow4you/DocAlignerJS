@@ -1,0 +1,2993 @@
+{
+ "docaligner_version": "1.1.1",
+ "images": {
+  "card_photo.png": {
+   "width": 512,
+   "height": 512
+  },
+  "synth_desk_landscape.png": {
+   "width": 1280,
+   "height": 960
+  },
+  "synth_large.png": {
+   "width": 2400,
+   "height": 1800
+  },
+  "synth_light_bg.png": {
+   "width": 1024,
+   "height": 768
+  },
+  "synth_no_document.png": {
+   "width": 800,
+   "height": 600
+  },
+  "synth_partial.png": {
+   "width": 1000,
+   "height": 750
+  },
+  "synth_portrait_phone.png": {
+   "width": 720,
+   "height": 1280
+  }
+ },
+ "results": [
+  {
+   "image": "card_photo.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": [
+    [
+     47.17430877685547,
+     223.29006958007812
+    ],
+    [
+     387.11651611328125,
+     198.05328369140625
+    ],
+    [
+     423.36700439453125,
+     345.578125
+    ],
+    [
+     40.44912338256836,
+     361.38214111328125
+    ]
+   ]
+  },
+  {
+   "image": "card_photo.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": [
+    [
+     47.17430877685547,
+     223.29006958007812
+    ],
+    [
+     387.11651611328125,
+     198.05328369140625
+    ],
+    [
+     423.36700439453125,
+     345.578125
+    ],
+    [
+     40.44912338256836,
+     361.38214111328125
+    ]
+   ]
+  },
+  {
+   "image": "synth_desk_landscape.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": [
+    [
+     397.8657531738281,
+     117.93421936035156
+    ],
+    [
+     899.0587158203125,
+     158.66712951660156
+    ],
+    [
+     953.334716796875,
+     840.252197265625
+    ],
+    [
+     326.6969909667969,
+     803.8945922851562
+    ]
+   ]
+  },
+  {
+   "image": "synth_desk_landscape.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": [
+    [
+     398.9642639160156,
+     117.73007202148438
+    ],
+    [
+     901.6080322265625,
+     158.31100463867188
+    ],
+    [
+     954.2015380859375,
+     839.6885986328125
+    ],
+    [
+     328.58587646484375,
+     803.883056640625
+    ]
+   ]
+  },
+  {
+   "image": "synth_large.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": [
+    [
+     697.990966796875,
+     257.45721435546875
+    ],
+    [
+     1655.9488525390625,
+     326.4552001953125
+    ],
+    [
+     1755.1251220703125,
+     1553.9918212890625
+    ],
+    [
+     609.4077758789062,
+     1495.550048828125
+    ]
+   ]
+  },
+  {
+   "image": "synth_large.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": [
+    [
+     696.7866821289062,
+     257.8139343261719
+    ],
+    [
+     1655.3975830078125,
+     328.1453857421875
+    ],
+    [
+     1753.4168701171875,
+     1555.865966796875
+    ],
+    [
+     606.0271606445312,
+     1497.537353515625
+    ]
+   ]
+  },
+  {
+   "image": "synth_light_bg.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": [
+    [
+     297.3153076171875,
+     89.1383056640625
+    ],
+    [
+     695.006591796875,
+     109.5284423828125
+    ],
+    [
+     724.09228515625,
+     678.9231567382812
+    ],
+    [
+     268.6526794433594,
+     659.2151489257812
+    ]
+   ]
+  },
+  {
+   "image": "synth_light_bg.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": [
+    [
+     297.3934020996094,
+     88.64472198486328
+    ],
+    [
+     697.70068359375,
+     109.66835021972656
+    ],
+    [
+     727.1569213867188,
+     678.47314453125
+    ],
+    [
+     268.8413391113281,
+     658.0222778320312
+    ]
+   ]
+  },
+  {
+   "image": "synth_no_document.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": []
+  },
+  {
+   "image": "synth_no_document.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": []
+  },
+  {
+   "image": "synth_partial.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": [
+    [
+     759.5479125976562,
+     10.267897605895996
+    ],
+    [
+     797.4872436523438,
+     597.8106689453125
+    ],
+    [
+     218.25308227539062,
+     638.4773559570312
+    ]
+   ]
+  },
+  {
+   "image": "synth_partial.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": [
+    [
+     796.8944702148438,
+     598.7021484375
+    ],
+    [
+     218.0457000732422,
+     638.7752075195312
+    ]
+   ]
+  },
+  {
+   "image": "synth_portrait_phone.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": [
+    [
+     147.9344482421875,
+     228.8893280029297
+    ],
+    [
+     586.9385986328125,
+     174.72193908691406
+    ],
+    [
+     636.9408569335938,
+     1057.666015625
+    ],
+    [
+     93.49815368652344,
+     1109.093017578125
+    ]
+   ]
+  },
+  {
+   "image": "synth_portrait_phone.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": []
+  },
+  {
+   "image": "card_photo.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": [
+    [
+     47.198760986328125,
+     223.2926025390625
+    ],
+    [
+     387.11651611328125,
+     198.05328369140625
+    ],
+    [
+     423.3831481933594,
+     345.5975646972656
+    ],
+    [
+     40.44912338256836,
+     361.38214111328125
+    ]
+   ]
+  },
+  {
+   "image": "card_photo.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": [
+    [
+     47.198760986328125,
+     223.2926025390625
+    ],
+    [
+     387.11651611328125,
+     198.05328369140625
+    ],
+    [
+     423.3831481933594,
+     345.5975646972656
+    ],
+    [
+     40.44912338256836,
+     361.38214111328125
+    ]
+   ]
+  },
+  {
+   "image": "synth_desk_landscape.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": [
+    [
+     397.839599609375,
+     117.94735717773438
+    ],
+    [
+     899.0350952148438,
+     158.675537109375
+    ],
+    [
+     953.3389282226562,
+     840.2613525390625
+    ],
+    [
+     326.7022705078125,
+     803.8916625976562
+    ]
+   ]
+  },
+  {
+   "image": "synth_desk_landscape.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": [
+    [
+     398.9717102050781,
+     117.71900939941406
+    ],
+    [
+     901.6312255859375,
+     158.30062866210938
+    ],
+    [
+     954.2015380859375,
+     839.6885986328125
+    ],
+    [
+     328.55712890625,
+     803.8712158203125
+    ]
+   ]
+  },
+  {
+   "image": "synth_large.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": [
+    [
+     698.0275268554688,
+     257.4375305175781
+    ],
+    [
+     1656.029052734375,
+     326.4137268066406
+    ],
+    [
+     1755.18505859375,
+     1553.9532470703125
+    ],
+    [
+     609.426025390625,
+     1495.5372314453125
+    ]
+   ]
+  },
+  {
+   "image": "synth_large.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": [
+    [
+     696.8079223632812,
+     257.83074951171875
+    ],
+    [
+     1655.4227294921875,
+     328.1436767578125
+    ],
+    [
+     1753.439208984375,
+     1555.8699951171875
+    ],
+    [
+     606.0219116210938,
+     1497.5328369140625
+    ]
+   ]
+  },
+  {
+   "image": "synth_light_bg.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": [
+    [
+     297.3153076171875,
+     89.1383056640625
+    ],
+    [
+     694.9932861328125,
+     109.53865814208984
+    ],
+    [
+     724.09228515625,
+     678.9231567382812
+    ],
+    [
+     268.6686706542969,
+     659.2127685546875
+    ]
+   ]
+  },
+  {
+   "image": "synth_light_bg.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": [
+    [
+     297.38336181640625,
+     88.68212127685547
+    ],
+    [
+     697.70068359375,
+     109.66835021972656
+    ],
+    [
+     727.1528930664062,
+     678.5836181640625
+    ],
+    [
+     268.8393859863281,
+     658.0526733398438
+    ]
+   ]
+  },
+  {
+   "image": "synth_no_document.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": []
+  },
+  {
+   "image": "synth_no_document.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": []
+  },
+  {
+   "image": "synth_partial.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": [
+    [
+     759.5258178710938,
+     10.267654418945312
+    ],
+    [
+     797.42919921875,
+     597.84521484375
+    ],
+    [
+     218.26036071777344,
+     638.4888916015625
+    ]
+   ]
+  },
+  {
+   "image": "synth_partial.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": [
+    [
+     796.8251953125,
+     598.7936401367188
+    ],
+    [
+     218.0290985107422,
+     638.7745361328125
+    ]
+   ]
+  },
+  {
+   "image": "synth_portrait_phone.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": [
+    [
+     147.93490600585938,
+     228.88868713378906
+    ],
+    [
+     586.9385986328125,
+     174.72193908691406
+    ],
+    [
+     636.9332885742188,
+     1057.6552734375
+    ],
+    [
+     93.49815368652344,
+     1109.093017578125
+    ]
+   ]
+  },
+  {
+   "image": "synth_portrait_phone.png",
+   "model": "lcnet100",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": []
+  },
+  {
+   "image": "card_photo.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": [
+    [
+     49.91164016723633,
+     223.70590209960938
+    ],
+    [
+     387.0848693847656,
+     198.45852661132812
+    ],
+    [
+     423.5387268066406,
+     345.8704528808594
+    ],
+    [
+     40.31276321411133,
+     361.36663818359375
+    ]
+   ]
+  },
+  {
+   "image": "card_photo.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": [
+    [
+     49.91164016723633,
+     223.70590209960938
+    ],
+    [
+     387.0848693847656,
+     198.45852661132812
+    ],
+    [
+     423.5387268066406,
+     345.8704528808594
+    ],
+    [
+     40.31276321411133,
+     361.36663818359375
+    ]
+   ]
+  },
+  {
+   "image": "synth_desk_landscape.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": [
+    [
+     398.8233642578125,
+     116.95760345458984
+    ],
+    [
+     902.3617553710938,
+     157.56101989746094
+    ],
+    [
+     954.4442138671875,
+     838.2621459960938
+    ],
+    [
+     326.7342224121094,
+     803.35693359375
+    ]
+   ]
+  },
+  {
+   "image": "synth_desk_landscape.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": [
+    [
+     400.3255920410156,
+     116.62139129638672
+    ],
+    [
+     903.1550903320312,
+     158.02903747558594
+    ],
+    [
+     955.5667114257812,
+     839.1220092773438
+    ],
+    [
+     328.49456787109375,
+     803.486328125
+    ]
+   ]
+  },
+  {
+   "image": "synth_large.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": [
+    [
+     696.5652465820312,
+     256.3633117675781
+    ],
+    [
+     1655.96533203125,
+     325.9088439941406
+    ],
+    [
+     1753.7791748046875,
+     1555.2379150390625
+    ],
+    [
+     606.0718994140625,
+     1496.153076171875
+    ]
+   ]
+  },
+  {
+   "image": "synth_large.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": [
+    [
+     697.1868286132812,
+     255.21656799316406
+    ],
+    [
+     1658.4534912109375,
+     326.5903625488281
+    ],
+    [
+     1754.6942138671875,
+     1556.605712890625
+    ],
+    [
+     608.4020385742188,
+     1496.178466796875
+    ]
+   ]
+  },
+  {
+   "image": "synth_light_bg.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": [
+    [
+     296.6448669433594,
+     87.95821380615234
+    ],
+    [
+     696.0451049804688,
+     109.38928985595703
+    ],
+    [
+     725.6974487304688,
+     678.0453491210938
+    ],
+    [
+     265.4764404296875,
+     659.2117309570312
+    ]
+   ]
+  },
+  {
+   "image": "synth_light_bg.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": [
+    [
+     297.9117431640625,
+     87.62616729736328
+    ],
+    [
+     698.6844482421875,
+     109.2483901977539
+    ],
+    [
+     728.7418212890625,
+     678.0010986328125
+    ],
+    [
+     267.10260009765625,
+     659.325927734375
+    ]
+   ]
+  },
+  {
+   "image": "synth_no_document.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": []
+  },
+  {
+   "image": "synth_no_document.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": []
+  },
+  {
+   "image": "synth_partial.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": [
+    [
+     797.9683227539062,
+     598.4780883789062
+    ],
+    [
+     218.45814514160156,
+     638.6056518554688
+    ]
+   ]
+  },
+  {
+   "image": "synth_partial.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": [
+    [
+     798.6614990234375,
+     598.9239501953125
+    ],
+    [
+     217.74383544921875,
+     639.452880859375
+    ]
+   ]
+  },
+  {
+   "image": "synth_portrait_phone.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": [
+    [
+     149.11514282226562,
+     227.20205688476562
+    ],
+    [
+     589.093505859375,
+     172.2852783203125
+    ],
+    [
+     638.481201171875,
+     1058.036865234375
+    ],
+    [
+     94.06856536865234,
+     1107.973388671875
+    ]
+   ]
+  },
+  {
+   "image": "synth_portrait_phone.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": [
+    [
+     632.1802978515625,
+     989.6914672851562
+    ]
+   ]
+  },
+  {
+   "image": "card_photo.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": [
+    [
+     49.91164016723633,
+     223.70590209960938
+    ],
+    [
+     387.0848693847656,
+     198.45852661132812
+    ],
+    [
+     423.54364013671875,
+     345.89434814453125
+    ],
+    [
+     40.31276321411133,
+     361.36663818359375
+    ]
+   ]
+  },
+  {
+   "image": "card_photo.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": [
+    [
+     49.91164016723633,
+     223.70590209960938
+    ],
+    [
+     387.0848693847656,
+     198.45852661132812
+    ],
+    [
+     423.54364013671875,
+     345.89434814453125
+    ],
+    [
+     40.31276321411133,
+     361.36663818359375
+    ]
+   ]
+  },
+  {
+   "image": "synth_desk_landscape.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": [
+    [
+     398.8233642578125,
+     116.95760345458984
+    ],
+    [
+     902.3496704101562,
+     157.55715942382812
+    ],
+    [
+     954.4314575195312,
+     838.2628784179688
+    ],
+    [
+     326.7299499511719,
+     803.3478393554688
+    ]
+   ]
+  },
+  {
+   "image": "synth_desk_landscape.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": [
+    [
+     400.3255920410156,
+     116.62139129638672
+    ],
+    [
+     903.0953979492188,
+     158.0126495361328
+    ],
+    [
+     955.5667114257812,
+     839.1220092773438
+    ],
+    [
+     328.5072021484375,
+     803.4871215820312
+    ]
+   ]
+  },
+  {
+   "image": "synth_large.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": [
+    [
+     696.6104125976562,
+     256.3607177734375
+    ],
+    [
+     1655.9991455078125,
+     325.9360046386719
+    ],
+    [
+     1753.8125,
+     1555.245361328125
+    ],
+    [
+     606.1871337890625,
+     1496.17041015625
+    ]
+   ]
+  },
+  {
+   "image": "synth_large.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": [
+    [
+     697.1607666015625,
+     255.2180633544922
+    ],
+    [
+     1658.439697265625,
+     326.60968017578125
+    ],
+    [
+     1754.666015625,
+     1556.625244140625
+    ],
+    [
+     608.396240234375,
+     1496.197021484375
+    ]
+   ]
+  },
+  {
+   "image": "synth_light_bg.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": [
+    [
+     296.67266845703125,
+     87.94432067871094
+    ],
+    [
+     696.023681640625,
+     109.39797973632812
+    ],
+    [
+     725.6859741210938,
+     678.054443359375
+    ],
+    [
+     265.4844055175781,
+     659.2011108398438
+    ]
+   ]
+  },
+  {
+   "image": "synth_light_bg.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": [
+    [
+     297.9210205078125,
+     87.6126708984375
+    ],
+    [
+     698.6680908203125,
+     109.23955535888672
+    ],
+    [
+     728.7327270507812,
+     678.0150146484375
+    ],
+    [
+     267.17120361328125,
+     659.3483276367188
+    ]
+   ]
+  },
+  {
+   "image": "synth_no_document.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": []
+  },
+  {
+   "image": "synth_no_document.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": []
+  },
+  {
+   "image": "synth_partial.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": [
+    [
+     797.9523315429688,
+     598.4751586914062
+    ],
+    [
+     218.45814514160156,
+     638.6056518554688
+    ]
+   ]
+  },
+  {
+   "image": "synth_partial.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": [
+    [
+     798.6483764648438,
+     598.9343872070312
+    ],
+    [
+     217.74383544921875,
+     639.452880859375
+    ]
+   ]
+  },
+  {
+   "image": "synth_portrait_phone.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": [
+    [
+     149.11514282226562,
+     227.20205688476562
+    ],
+    [
+     589.0831298828125,
+     172.30516052246094
+    ],
+    [
+     638.481201171875,
+     1058.036865234375
+    ],
+    [
+     94.06856536865234,
+     1107.973388671875
+    ]
+   ]
+  },
+  {
+   "image": "synth_portrait_phone.png",
+   "model": "fastvit_t8",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": [
+    [
+     632.0133056640625,
+     989.9226684570312
+    ]
+   ]
+  },
+  {
+   "image": "card_photo.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": [
+    [
+     48.151893615722656,
+     223.47686767578125
+    ],
+    [
+     387.1343994140625,
+     198.099609375
+    ],
+    [
+     423.03619384765625,
+     345.5133361816406
+    ],
+    [
+     40.14861297607422,
+     361.3878173828125
+    ]
+   ]
+  },
+  {
+   "image": "card_photo.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": [
+    [
+     48.151893615722656,
+     223.47686767578125
+    ],
+    [
+     387.1343994140625,
+     198.099609375
+    ],
+    [
+     423.03619384765625,
+     345.5133361816406
+    ],
+    [
+     40.14861297607422,
+     361.3878173828125
+    ]
+   ]
+  },
+  {
+   "image": "synth_desk_landscape.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": [
+    [
+     398.6915588378906,
+     116.19694519042969
+    ],
+    [
+     901.9012451171875,
+     157.8264923095703
+    ],
+    [
+     955.39306640625,
+     839.6170043945312
+    ],
+    [
+     327.0549011230469,
+     803.6383056640625
+    ]
+   ]
+  },
+  {
+   "image": "synth_desk_landscape.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": [
+    [
+     399.1993408203125,
+     116.12994384765625
+    ],
+    [
+     902.6762084960938,
+     157.67681884765625
+    ],
+    [
+     955.3120727539062,
+     839.5894775390625
+    ],
+    [
+     327.4903259277344,
+     803.3726196289062
+    ]
+   ]
+  },
+  {
+   "image": "synth_large.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": [
+    [
+     695.0756225585938,
+     256.07452392578125
+    ],
+    [
+     1655.7625732421875,
+     327.16241455078125
+    ],
+    [
+     1755.3280029296875,
+     1557.1722412109375
+    ],
+    [
+     606.2084350585938,
+     1496.8865966796875
+    ]
+   ]
+  },
+  {
+   "image": "synth_large.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": [
+    [
+     696.7373657226562,
+     255.34068298339844
+    ],
+    [
+     1657.1824951171875,
+     327.1725158691406
+    ],
+    [
+     1756.0670166015625,
+     1556.859375
+    ],
+    [
+     605.6210327148438,
+     1495.9833984375
+    ]
+   ]
+  },
+  {
+   "image": "synth_light_bg.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": [
+    [
+     298.0728454589844,
+     87.5804672241211
+    ],
+    [
+     697.4884033203125,
+     108.33715057373047
+    ],
+    [
+     727.6234741210938,
+     677.6487426757812
+    ],
+    [
+     267.5335693359375,
+     658.2111206054688
+    ]
+   ]
+  },
+  {
+   "image": "synth_light_bg.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": [
+    [
+     297.7366943359375,
+     87.16242980957031
+    ],
+    [
+     698.8516845703125,
+     108.66069030761719
+    ],
+    [
+     728.6376953125,
+     677.15966796875
+    ],
+    [
+     268.0339050292969,
+     658.201171875
+    ]
+   ]
+  },
+  {
+   "image": "synth_no_document.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": []
+  },
+  {
+   "image": "synth_no_document.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": []
+  },
+  {
+   "image": "synth_partial.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": [
+    [
+     797.4310302734375,
+     598.1396484375
+    ],
+    [
+     217.72454833984375,
+     637.5502319335938
+    ]
+   ]
+  },
+  {
+   "image": "synth_partial.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": [
+    [
+     764.703857421875,
+     11.955911636352539
+    ],
+    [
+     798.6957397460938,
+     597.3985595703125
+    ],
+    [
+     217.6916046142578,
+     637.3966064453125
+    ]
+   ]
+  },
+  {
+   "image": "synth_portrait_phone.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": [
+    [
+     148.05731201171875,
+     227.00363159179688
+    ],
+    [
+     587.9794311523438,
+     171.91659545898438
+    ],
+    [
+     637.8170166015625,
+     1057.6607666015625
+    ],
+    [
+     93.34170532226562,
+     1108.327880859375
+    ]
+   ]
+  },
+  {
+   "image": "synth_portrait_phone.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": [
+    [
+     144.95126342773438,
+     335.29669189453125
+    ],
+    [
+     635.6449584960938,
+     990.6489868164062
+    ]
+   ]
+  },
+  {
+   "image": "card_photo.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": [
+    [
+     48.151893615722656,
+     223.47686767578125
+    ],
+    [
+     387.1561279296875,
+     198.08795166015625
+    ],
+    [
+     423.03619384765625,
+     345.5133361816406
+    ],
+    [
+     40.14861297607422,
+     361.3878173828125
+    ]
+   ]
+  },
+  {
+   "image": "card_photo.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": [
+    [
+     48.151893615722656,
+     223.47686767578125
+    ],
+    [
+     387.1561279296875,
+     198.08795166015625
+    ],
+    [
+     423.03619384765625,
+     345.5133361816406
+    ],
+    [
+     40.14861297607422,
+     361.3878173828125
+    ]
+   ]
+  },
+  {
+   "image": "synth_desk_landscape.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": [
+    [
+     398.6915588378906,
+     116.19694519042969
+    ],
+    [
+     901.9012451171875,
+     157.8264923095703
+    ],
+    [
+     955.39306640625,
+     839.6170043945312
+    ],
+    [
+     327.0541076660156,
+     803.62890625
+    ]
+   ]
+  },
+  {
+   "image": "synth_desk_landscape.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": [
+    [
+     399.1993408203125,
+     116.12994384765625
+    ],
+    [
+     902.6650390625,
+     157.6982421875
+    ],
+    [
+     955.3247680664062,
+     839.5897827148438
+    ],
+    [
+     327.4903259277344,
+     803.3726196289062
+    ]
+   ]
+  },
+  {
+   "image": "synth_large.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": [
+    [
+     695.0756225585938,
+     256.07452392578125
+    ],
+    [
+     1655.7618408203125,
+     327.1535949707031
+    ],
+    [
+     1755.3350830078125,
+     1557.1524658203125
+    ],
+    [
+     606.2017211914062,
+     1496.886474609375
+    ]
+   ]
+  },
+  {
+   "image": "synth_large.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": [
+    [
+     696.7424926757812,
+     255.34976196289062
+    ],
+    [
+     1657.1790771484375,
+     327.1784362792969
+    ],
+    [
+     1756.0670166015625,
+     1556.859375
+    ],
+    [
+     605.6198120117188,
+     1495.9857177734375
+    ]
+   ]
+  },
+  {
+   "image": "synth_light_bg.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": [
+    [
+     298.0728454589844,
+     87.5804672241211
+    ],
+    [
+     697.4884033203125,
+     108.33715057373047
+    ],
+    [
+     727.6444702148438,
+     677.5923461914062
+    ],
+    [
+     267.56402587890625,
+     658.2129516601562
+    ]
+   ]
+  },
+  {
+   "image": "synth_light_bg.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": [
+    [
+     297.7366943359375,
+     87.16242980957031
+    ],
+    [
+     698.8516845703125,
+     108.66069030761719
+    ],
+    [
+     728.6376953125,
+     677.15966796875
+    ],
+    [
+     268.0339050292969,
+     658.201171875
+    ]
+   ]
+  },
+  {
+   "image": "synth_no_document.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": []
+  },
+  {
+   "image": "synth_no_document.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": []
+  },
+  {
+   "image": "synth_partial.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": [
+    [
+     797.4310302734375,
+     598.1396484375
+    ],
+    [
+     217.71945190429688,
+     637.5620727539062
+    ]
+   ]
+  },
+  {
+   "image": "synth_partial.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": [
+    [
+     764.7409057617188,
+     11.907023429870605
+    ],
+    [
+     798.6957397460938,
+     597.3985595703125
+    ],
+    [
+     217.69900512695312,
+     637.4118041992188
+    ]
+   ]
+  },
+  {
+   "image": "synth_portrait_phone.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": [
+    [
+     148.05731201171875,
+     227.00363159179688
+    ],
+    [
+     587.9794311523438,
+     171.91659545898438
+    ],
+    [
+     637.8005981445312,
+     1057.6417236328125
+    ],
+    [
+     93.32752227783203,
+     1108.3504638671875
+    ]
+   ]
+  },
+  {
+   "image": "synth_portrait_phone.png",
+   "model": "fastvit_sa24",
+   "type": "heatmap",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": [
+    [
+     144.9513702392578,
+     335.37042236328125
+    ],
+    [
+     635.5660400390625,
+     990.54541015625
+    ]
+   ]
+  },
+  {
+   "image": "card_photo.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": [
+    [
+     41.59392166137695,
+     219.19119262695312
+    ],
+    [
+     389.74090576171875,
+     201.5537109375
+    ],
+    [
+     423.3140869140625,
+     343.0752868652344
+    ],
+    [
+     37.749114990234375,
+     361.9275817871094
+    ]
+   ]
+  },
+  {
+   "image": "card_photo.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": [
+    [
+     41.59392166137695,
+     219.19119262695312
+    ],
+    [
+     389.74090576171875,
+     201.5537109375
+    ],
+    [
+     423.3140869140625,
+     343.0752868652344
+    ],
+    [
+     37.749114990234375,
+     361.9275817871094
+    ]
+   ]
+  },
+  {
+   "image": "synth_desk_landscape.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": [
+    [
+     408.2223129272461,
+     125.27220726013184
+    ],
+    [
+     891.0109710693359,
+     149.82160091400146
+    ],
+    [
+     941.4417266845703,
+     834.8078727722168
+    ],
+    [
+     326.67991638183594,
+     813.8948822021484
+    ]
+   ]
+  },
+  {
+   "image": "synth_desk_landscape.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": [
+    [
+     400.46131134033203,
+     130.72540283203125
+    ],
+    [
+     898.2360458374023,
+     162.125244140625
+    ],
+    [
+     974.1489410400391,
+     830.4788589477539
+    ],
+    [
+     317.06490993499756,
+     804.5684051513672
+    ]
+   ]
+  },
+  {
+   "image": "synth_large.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": [
+    [
+     712.0748519897461,
+     262.60215640068054
+    ],
+    [
+     1644.579792022705,
+     316.5297657251358
+    ],
+    [
+     1748.2179164886475,
+     1539.5823955535889
+    ],
+    [
+     596.6604709625244,
+     1501.1991262435913
+    ]
+   ]
+  },
+  {
+   "image": "synth_large.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": [
+    [
+     706.4216673374176,
+     283.5154205560684
+    ],
+    [
+     1657.3576211929321,
+     326.9101291894913
+    ],
+    [
+     1767.2007322311401,
+     1546.0426568984985
+    ],
+    [
+     593.6985611915588,
+     1521.008312702179
+    ]
+   ]
+  },
+  {
+   "image": "synth_light_bg.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": [
+    [
+     301.3055419921875,
+     97.60646438598633
+    ],
+    [
+     696.9613037109375,
+     112.16511154174805
+    ],
+    [
+     710.3908081054688,
+     665.8200988769531
+    ],
+    [
+     267.29840087890625,
+     659.3361511230469
+    ]
+   ]
+  },
+  {
+   "image": "synth_light_bg.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": [
+    [
+     298.2422180175781,
+     99.10530853271484
+    ],
+    [
+     701.2535552978516,
+     112.65925598144531
+    ],
+    [
+     716.3133392333984,
+     666.557373046875
+    ],
+    [
+     272.6927795410156,
+     662.9542236328125
+    ]
+   ]
+  },
+  {
+   "image": "synth_no_document.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": []
+  },
+  {
+   "image": "synth_no_document.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": []
+  },
+  {
+   "image": "synth_partial.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": [
+    [
+     246.48243188858032,
+     127.23995000123978
+    ],
+    [
+     768.5529589653015,
+     224.37693178653717
+    ],
+    [
+     812.3365640640259,
+     611.8588596582413
+    ],
+    [
+     220.6234484910965,
+     647.5031822919846
+    ]
+   ]
+  },
+  {
+   "image": "synth_partial.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": [
+    [
+     244.88665163516998,
+     257.8462064266205
+    ],
+    [
+     779.3969959020615,
+     264.7612541913986
+    ],
+    [
+     821.1880922317505,
+     611.9307428598404
+    ],
+    [
+     200.50938054919243,
+     648.1005102396011
+    ]
+   ]
+  },
+  {
+   "image": "synth_portrait_phone.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp32",
+   "centerCrop": false,
+   "polygon": [
+    [
+     164.51607942581177,
+     237.60129928588867
+    ],
+    [
+     585.3556394577026,
+     193.87811660766602
+    ],
+    [
+     647.0752429962158,
+     1056.4037322998047
+    ],
+    [
+     84.1883236169815,
+     1098.1385803222656
+    ]
+   ]
+  },
+  {
+   "image": "synth_portrait_phone.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp32",
+   "centerCrop": true,
+   "polygon": []
+  },
+  {
+   "image": "card_photo.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": [
+    [
+     41.72344207763672,
+     219.19772338867188
+    ],
+    [
+     389.71356201171875,
+     201.63095092773438
+    ],
+    [
+     423.2632141113281,
+     343.1135559082031
+    ],
+    [
+     37.80781173706055,
+     362.0543518066406
+    ]
+   ]
+  },
+  {
+   "image": "card_photo.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": [
+    [
+     41.72344207763672,
+     219.19772338867188
+    ],
+    [
+     389.71356201171875,
+     201.63095092773438
+    ],
+    [
+     423.2632141113281,
+     343.1135559082031
+    ],
+    [
+     37.80781173706055,
+     362.0543518066406
+    ]
+   ]
+  },
+  {
+   "image": "synth_desk_landscape.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": [
+    [
+     408.4184265136719,
+     125.23070812225342
+    ],
+    [
+     890.8269500732422,
+     150.19392013549805
+    ],
+    [
+     941.6178131103516,
+     834.9067497253418
+    ],
+    [
+     327.1314239501953,
+     813.9612007141113
+    ]
+   ]
+  },
+  {
+   "image": "synth_desk_landscape.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": [
+    [
+     400.6789779663086,
+     130.57764530181885
+    ],
+    [
+     897.9862213134766,
+     162.6469087600708
+    ],
+    [
+     973.9266967773438,
+     830.5890655517578
+    ],
+    [
+     317.4550247192383,
+     804.9916648864746
+    ]
+   ]
+  },
+  {
+   "image": "synth_large.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": [
+    [
+     712.1313571929932,
+     262.3622328042984
+    ],
+    [
+     1644.9241161346436,
+     316.94068014621735
+    ],
+    [
+     1748.521900177002,
+     1539.682924747467
+    ],
+    [
+     597.9091286659241,
+     1501.4301180839539
+    ]
+   ]
+  },
+  {
+   "image": "synth_large.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": [
+    [
+     706.8546831607819,
+     283.78466069698334
+    ],
+    [
+     1657.4408769607544,
+     328.11071276664734
+    ],
+    [
+     1766.8768286705017,
+     1546.702802181244
+    ],
+    [
+     594.8061525821686,
+     1521.4537739753723
+    ]
+   ]
+  },
+  {
+   "image": "synth_light_bg.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": [
+    [
+     301.3120422363281,
+     97.75300598144531
+    ],
+    [
+     696.9113159179688,
+     112.37136840820312
+    ],
+    [
+     710.7000122070312,
+     665.7708435058594
+    ],
+    [
+     267.46234130859375,
+     659.3309783935547
+    ]
+   ]
+  },
+  {
+   "image": "synth_light_bg.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": [
+    [
+     298.5004196166992,
+     99.17443084716797
+    ],
+    [
+     701.2279663085938,
+     112.85239791870117
+    ],
+    [
+     716.5045013427734,
+     666.5948181152344
+    ],
+    [
+     272.9465522766113,
+     663.2454071044922
+    ]
+   ]
+  },
+  {
+   "image": "synth_no_document.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": []
+  },
+  {
+   "image": "synth_no_document.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": []
+  },
+  {
+   "image": "synth_partial.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": [
+    [
+     247.35978245735168,
+     112.05385252833366
+    ],
+    [
+     768.9210176467896,
+     211.12442761659622
+    ],
+    [
+     811.9670152664185,
+     612.1510863304138
+    ],
+    [
+     221.07496857643127,
+     647.4524438381195
+    ]
+   ]
+  },
+  {
+   "image": "synth_partial.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": [
+    [
+     245.1024129986763,
+     249.6221512556076
+    ],
+    [
+     780.1216393709183,
+     257.2820484638214
+    ],
+    [
+     821.6678500175476,
+     612.7190440893173
+    ],
+    [
+     200.87532326579094,
+     648.4872847795486
+    ]
+   ]
+  },
+  {
+   "image": "synth_portrait_phone.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp16",
+   "centerCrop": false,
+   "polygon": [
+    [
+     165.02421855926514,
+     238.0146598815918
+    ],
+    [
+     585.4696226119995,
+     194.26742553710938
+    ],
+    [
+     646.9496726989746,
+     1056.443862915039
+    ],
+    [
+     84.68061089515686,
+     1098.1169891357422
+    ]
+   ]
+  },
+  {
+   "image": "synth_portrait_phone.png",
+   "model": "lcnet050",
+   "type": "point",
+   "precision": "fp16",
+   "centerCrop": true,
+   "polygon": []
+  }
+ ],
+ "intermediates": {
+  "card_photo.png": {
+   "heatmaps": {
+    "lcnet100": {
+     "file": "card_photo.lcnet100.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "lcnet100@fp16": {
+     "file": "card_photo.lcnet100.fp16.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_t8": {
+     "file": "card_photo.fastvit_t8.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_t8@fp16": {
+     "file": "card_photo.fastvit_t8.fp16.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_sa24": {
+     "file": "card_photo.fastvit_sa24.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_sa24@fp16": {
+     "file": "card_photo.fastvit_sa24.fp16.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    }
+   },
+   "points": {
+    "lcnet050": {
+     "points": [
+      0.08123812824487686,
+      0.4281077980995178,
+      0.7612127065658569,
+      0.3936595916748047,
+      0.8267853260040283,
+      0.6700689196586609,
+      0.07372874021530151,
+      0.706889808177948
+     ],
+     "has_obj": 0.9999982118606567
+    },
+    "lcnet050@fp16": {
+     "points": [
+      0.08149109780788422,
+      0.42812055349349976,
+      0.7611593008041382,
+      0.3938104510307312,
+      0.8266859650611877,
+      0.6701436638832092,
+      0.07384338229894638,
+      0.707137405872345
+     ],
+     "has_obj": 0.9999982118606567
+    }
+   },
+   "input": "card_photo.input.bin",
+   "input_crop": "card_photo.input_crop.bin"
+  },
+  "synth_desk_landscape.png": {
+   "heatmaps": {
+    "lcnet100": {
+     "file": "synth_desk_landscape.lcnet100.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "lcnet100@fp16": {
+     "file": "synth_desk_landscape.lcnet100.fp16.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_t8": {
+     "file": "synth_desk_landscape.fastvit_t8.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_t8@fp16": {
+     "file": "synth_desk_landscape.fastvit_t8.fp16.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_sa24": {
+     "file": "synth_desk_landscape.fastvit_sa24.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_sa24@fp16": {
+     "file": "synth_desk_landscape.fastvit_sa24.fp16.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    }
+   },
+   "points": {
+    "lcnet050": {
+     "points": [
+      0.318923681974411,
+      0.13049188256263733,
+      0.6961023211479187,
+      0.15606416761875153,
+      0.7355013489723206,
+      0.8695915341377258,
+      0.2552186846733093,
+      0.8478071689605713
+     ],
+     "has_obj": 0.9998577833175659
+    },
+    "lcnet050@fp16": {
+     "points": [
+      0.31907689571380615,
+      0.13044865429401398,
+      0.6959585547447205,
+      0.1564520001411438,
+      0.7356389164924622,
+      0.8696945309638977,
+      0.2555714249610901,
+      0.847876250743866
+     ],
+     "has_obj": 0.9998487830162048
+    }
+   },
+   "input": "synth_desk_landscape.input.bin",
+   "input_crop": "synth_desk_landscape.input_crop.bin"
+  },
+  "synth_large.png": {
+   "heatmaps": {
+    "lcnet100": {
+     "file": "synth_large.lcnet100.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "lcnet100@fp16": {
+     "file": "synth_large.lcnet100.fp16.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_t8": {
+     "file": "synth_large.fastvit_t8.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_t8@fp16": {
+     "file": "synth_large.fastvit_t8.fp16.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_sa24": {
+     "file": "synth_large.fastvit_sa24.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_sa24@fp16": {
+     "file": "synth_large.fastvit_sa24.fp16.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    }
+   },
+   "points": {
+    "lcnet050": {
+     "points": [
+      0.29669785499572754,
+      0.14589008688926697,
+      0.6852415800094604,
+      0.17584986984729767,
+      0.7284241318702698,
+      0.8553235530853271,
+      0.2486085295677185,
+      0.833999514579773
+     ],
+     "has_obj": 0.999330997467041
+    },
+    "lcnet050@fp16": {
+     "points": [
+      0.2967213988304138,
+      0.145756796002388,
+      0.6853850483894348,
+      0.17607815563678741,
+      0.7285507917404175,
+      0.8553794026374817,
+      0.2491288036108017,
+      0.8341278433799744
+     ],
+     "has_obj": 0.9992541670799255
+    }
+   },
+   "input": "synth_large.input.bin",
+   "input_crop": "synth_large.input_crop.bin"
+  },
+  "synth_light_bg.png": {
+   "heatmaps": {
+    "lcnet100": {
+     "file": "synth_light_bg.lcnet100.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "lcnet100@fp16": {
+     "file": "synth_light_bg.lcnet100.fp16.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_t8": {
+     "file": "synth_light_bg.fastvit_t8.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_t8@fp16": {
+     "file": "synth_light_bg.fastvit_t8.fp16.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_sa24": {
+     "file": "synth_light_bg.fastvit_sa24.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_sa24@fp16": {
+     "file": "synth_light_bg.fastvit_sa24.fp16.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    }
+   },
+   "points": {
+    "lcnet050": {
+     "points": [
+      0.2942436933517456,
+      0.12709175050258636,
+      0.6806262731552124,
+      0.14604832231998444,
+      0.6937410235404968,
+      0.8669532537460327,
+      0.2610335946083069,
+      0.8585106134414673
+     ],
+     "has_obj": 0.9992377758026123
+    },
+    "lcnet050@fp16": {
+     "points": [
+      0.2942500412464142,
+      0.12728255987167358,
+      0.6805774569511414,
+      0.14631688594818115,
+      0.694042980670929,
+      0.8668891191482544,
+      0.2611936926841736,
+      0.8585038781166077
+     ],
+     "has_obj": 0.9992125630378723
+    }
+   },
+   "input": "synth_light_bg.input.bin",
+   "input_crop": "synth_light_bg.input_crop.bin"
+  },
+  "synth_no_document.png": {
+   "heatmaps": {
+    "lcnet100": {
+     "file": "synth_no_document.lcnet100.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "lcnet100@fp16": {
+     "file": "synth_no_document.lcnet100.fp16.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_t8": {
+     "file": "synth_no_document.fastvit_t8.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_t8@fp16": {
+     "file": "synth_no_document.fastvit_t8.fp16.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_sa24": {
+     "file": "synth_no_document.fastvit_sa24.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_sa24@fp16": {
+     "file": "synth_no_document.fastvit_sa24.fp16.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    }
+   },
+   "points": {
+    "lcnet050": {
+     "points": [
+      0.39059025049209595,
+      0.6221550703048706,
+      0.8234686851501465,
+      0.706256628036499,
+      0.8532459735870361,
+      0.9694526791572571,
+      0.3387860059738159,
+      0.8917146325111389
+     ],
+     "has_obj": 0.012100636959075928
+    },
+    "lcnet050@fp16": {
+     "points": [
+      0.39684951305389404,
+      0.6353587508201599,
+      0.8253359198570251,
+      0.7198805809020996,
+      0.8506004810333252,
+      0.9734340310096741,
+      0.3450576663017273,
+      0.8912783265113831
+     ],
+     "has_obj": 0.010445505380630493
+    }
+   },
+   "input": "synth_no_document.input.bin",
+   "input_crop": "synth_no_document.input_crop.bin"
+  },
+  "synth_partial.png": {
+   "heatmaps": {
+    "lcnet100": {
+     "file": "synth_partial.lcnet100.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "lcnet100@fp16": {
+     "file": "synth_partial.lcnet100.fp16.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_t8": {
+     "file": "synth_partial.fastvit_t8.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_t8@fp16": {
+     "file": "synth_partial.fastvit_t8.fp16.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_sa24": {
+     "file": "synth_partial.fastvit_sa24.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_sa24@fp16": {
+     "file": "synth_partial.fastvit_sa24.fp16.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    }
+   },
+   "points": {
+    "lcnet050": {
+     "points": [
+      0.24648243188858032,
+      0.1696532666683197,
+      0.7685529589653015,
+      0.29916924238204956,
+      0.8123365640640259,
+      0.815811812877655,
+      0.2206234484910965,
+      0.8633375763893127
+     ],
+     "has_obj": 0.9184619188308716
+    },
+    "lcnet050@fp16": {
+     "points": [
+      0.24735978245735168,
+      0.14940513670444489,
+      0.7689210176467896,
+      0.2814992368221283,
+      0.8119670152664185,
+      0.8162014484405518,
+      0.22107496857643127,
+      0.8632699251174927
+     ],
+     "has_obj": 0.9139359593391418
+    }
+   },
+   "input": "synth_partial.input.bin",
+   "input_crop": "synth_partial.input_crop.bin"
+  },
+  "synth_portrait_phone.png": {
+   "heatmaps": {
+    "lcnet100": {
+     "file": "synth_portrait_phone.lcnet100.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "lcnet100@fp16": {
+     "file": "synth_portrait_phone.lcnet100.fp16.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_t8": {
+     "file": "synth_portrait_phone.fastvit_t8.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_t8@fp16": {
+     "file": "synth_portrait_phone.fastvit_t8.fp16.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_sa24": {
+     "file": "synth_portrait_phone.fastvit_sa24.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    },
+    "fastvit_sa24@fp16": {
+     "file": "synth_portrait_phone.fastvit_sa24.fp16.heatmap.bin",
+     "shape": [
+      1,
+      4,
+      128,
+      128
+     ]
+    }
+   },
+   "points": {
+    "lcnet050": {
+     "points": [
+      0.2284945547580719,
+      0.18562601506710052,
+      0.8129939436912537,
+      0.15146727859973907,
+      0.898715615272522,
+      0.8253154158592224,
+      0.11692822724580765,
+      0.85792076587677
+     ],
+     "has_obj": 0.9969310760498047
+    },
+    "lcnet050@fp16": {
+     "points": [
+      0.2292003035545349,
+      0.1859489530324936,
+      0.8131522536277771,
+      0.1517714262008667,
+      0.8985412120819092,
+      0.8253467679023743,
+      0.11761195957660675,
+      0.8579038977622986
+     ],
+     "has_obj": 0.9967354536056519
+    }
+   },
+   "input": "synth_portrait_phone.input.bin",
+   "input_crop": "synth_portrait_phone.input_crop.bin"
+  }
+ }
+}

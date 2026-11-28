@@ -1,0 +1,13 @@
+docaligner
+
+This product is a JavaScript port of DocAligner (https://github.com/DocsaidLab/DocAligner),
+Copyright (c) 2023 Ze Yuan / DocsaidLab, licensed under the Apache License, Version 2.0.
+
+The ONNX models in models/ are the DocAligner models published by DocsaidLab,
+under the Apache License, Version 2.0 (see models/LICENSE). The *_fp32.onnx files
+are unmodified. The *_fp16.onnx files are derived from them by tools/convert_fp16.py,
+which stores the weights as float16 and adds Cast nodes; the network is otherwise unchanged.
+
+The pre- and post-processing reproduce the behaviour of the docaligner-docsaid
+Python package and of the OpenCV routines it relies on (cv2.resize INTER_LINEAR,
+Otsu thresholding, findContours RETR_EXTERNAL / CHAIN_APPROX_SIMPLE, moments).

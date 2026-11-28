@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DocAligner Web: on-device document corner detection</title>
+<script type="importmap">
+{ "imports": { "onnxruntime-web/webgpu": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/ort.webgpu.min.mjs" } }
+</script>
+<link rel="stylesheet" href="./demo.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>DocAligner Web</h1>
+    <p>Document corner detection that runs on this device. Images never leave the browser.</p>
+  </div>
+  <div id="status" class="status" data-state="loading"><span class="dot"></span><span id="status-text">Starting…</span></div>
+</header>
+
+<main class="layout">
+  <section class="stage">
+    <div id="viewport" class="viewport" data-empty="true">
+      <canvas id="view" aria-label="Image with detected document corners"></canvas>
+      <video id="video" playsinline muted hidden></video>
+      <label class="drop" for="file">
+        <strong>Drop an image here</strong>
+        <span>or click to choose one, or try a sample below</span>
+      </label>
+    </div>
+    <div class="toolbar">
+      <label class="btn" for="file">Open image</label>
+      <input id="file" type="file" accept="image/*" hidden>
+      <button id="camera" class="btn" type="button">Camera</button>
+      <button id="capture" class="btn primary" type="button" hidden>Capture</button>
+      <span class="sep"></span>
+      <span class="label">Samples</span>
+      <div id="samples" class="chips"></div>
+    </div>
+    <p class="hint" id="hint">Drag the corner handles to adjust them before flattening.</p>
+  </section>
+
+  <aside class="panel">
+    <fieldset class="group">
+      <legend>Model</legend>
+      <label class="field"><span>Network</span>
+        <select id="model">
+          <option value="lcnet100">lcnet100 · heatmap</option>
+          <option value="fastvit_t8">fastvit_t8 · heatmap</option>
+          <option value="fastvit_sa24">fastvit_sa24 · heatmap</option>
+          <option value="lcnet050">lcnet050 · point</option>
+        </select>
+      </label>
+      <label class="field"><span>Weights</span>
+        <select id="precision">
+          <option value="fp16">fp16 · half the download</option>
+          <option value="fp32">fp32 · identical to Python</option>
+        </select>
+      </label>
+      <label class="field"><span>Backend</span>
+        <select id="backend">
+          <option value="auto">Auto (WebGPU, else WASM)</option>
+          <option value="webgpu">WebGPU</option>
+          <option value="wasm">WebAssembly</option>
+        </select>
+      </label>
+      <label class="check"><input id="crop" type="checkbox"> Center crop (<code>do_center_crop</code>)</label>
+      <div id="progress" class="progress" hidden><div></div></div>
+    </fieldset>
+
+    <section class="group">
+      <h2>Corners</h2>
+      <table class="corners">
+        <thead><tr><th></th><th>x</th><th>y</th><th>score</th></tr></thead>
+        <tbody id="corner-rows">
+          <tr><th>Top left</th><td>–</td><td>–</td><td>–</td></tr>
+          <tr><th>Top right</th><td>–</td><td>–</td><td>–</td></tr>
+          <tr><th>Bottom right</th><td>–</td><td>–</td><td>–</td></tr>
+          <tr><th>Bottom left</th><td>–</td><td>–</td><td>–</td></tr>
+        </tbody>
+      </table>
+      <dl id="timings" class="timings"></dl>
+    </section>
+
+    <section class="group">
+      <div class="row-head">
+        <h2>Flattened</h2>
+        <button id="download" class="btn small" type="button" disabled>Download PNG</button>
+      </div>
+      <div class="flat-wrap"><canvas id="flat" aria-label="Perspective-corrected document"></canvas></div>
+    </section>
+  </aside>
+</main>
+<script type="module" src="./demo.js"></script>
+</body>
+</html>

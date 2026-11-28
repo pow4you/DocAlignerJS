@@ -1,0 +1,122 @@
+{
+ "synth_desk_landscape.png": {
+  "width": 1280,
+  "height": 960,
+  "corners": [
+   [
+    402,
+    118
+   ],
+   [
+    905,
+    160
+   ],
+   [
+    958,
+    842
+   ],
+   [
+    330,
+    805
+   ]
+  ]
+ },
+ "synth_portrait_phone.png": {
+  "width": 720,
+  "height": 1280,
+  "corners": [
+   [
+    150,
+    230
+   ],
+   [
+    590,
+    175
+   ],
+   [
+    640,
+    1060
+   ],
+   [
+    95,
+    1110
+   ]
+  ]
+ },
+ "synth_large.png": {
+  "width": 2400,
+  "height": 1800,
+  "corners": [
+   [
+    700,
+    260
+   ],
+   [
+    1660,
+    330
+   ],
+   [
+    1760,
+    1560
+   ],
+   [
+    610,
+    1500
+   ]
+  ]
+ },
+ "synth_light_bg.png": {
+  "width": 1024,
+  "height": 768,
+  "corners": [
+   [
+    300,
+    90
+   ],
+   [
+    700,
+    110
+   ],
+   [
+    730,
+    680
+   ],
+   [
+    270,
+    660
+   ]
+  ]
+ },
+ "synth_partial.png": {
+  "width": 1000,
+  "height": 750,
+  "corners": [
+   [
+    260,
+    -140
+   ],
+   [
+    760,
+    -90
+   ],
+   [
+    800,
+    600
+   ],
+   [
+    220,
+    640
+   ]
+  ]
+ },
+ "synth_no_document.png": {
+  "width": 800,
+  "height": 600,
+  "corners": null
+ },
+ "card_photo.png": {
+  "width": 512,
+  "height": 512,
+  "corners": null
+ }
+}

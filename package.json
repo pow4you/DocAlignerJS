@@ -1,10 +1,45 @@
 {
-  "name": "${PROJECT_NAME}",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "name": "docaligner",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DocAligner document corner detection, running on-device in the browser with onnxruntime-web (WebGPU / WebAssembly). A JS port of the docaligner-docsaid Python package.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./worker": "./src/worker.js",
+    "./models/*": "./models/*"
   },
-  "private": true
+  "files": [
+    "src",
+    "models",
+    "NOTICE"
+  ],
+  "sideEffects": false,
+  "peerDependencies": {
+    "onnxruntime-web": ">=1.20.0"
+  },
+  "scripts": {
+    "serve": "python tools/serve.py",
+    "serve:isolated": "python tools/serve.py --isolate",
+    "models": "python tools/download_models.py && python tools/convert_fp16.py",
+    "typecheck": "tsc -p jsconfig.json"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0 || ^6.0.0"
+  },
+  "keywords": [
+    "document",
+    "corner-detection",
+    "document-scanner",
+    "onnx",
+    "onnxruntime-web",
+    "webgpu",
+    "docaligner"
+  ],
+  "license": "Apache-2.0"
 }

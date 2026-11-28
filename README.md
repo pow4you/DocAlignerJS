@@ -143,6 +143,16 @@ The tests use PNG on purpose. Browsers and OpenCV decode JPEG with slightly diff
 - `fastvit_sa24` is 42 MB even as fp16, which is heavy for a web page. Start with `lcnet100` or `fastvit_t8`.
 - To ship only what the default needs, deploy just `models/*_fp16.onnx`.
 
+### Vercel
+
+[vercel.json](vercel.json) deploys the repository as a static site:
+
+- There is no install or build step, and the repository root is served as it is.
+- `/` redirects to the demo at `/demo/`.
+- Every response carries the COOP/COEP headers, so WASM runs multi-threaded.
+
+Don't set a Python entrypoint (`[tool.vercel]` in `pyproject.toml`). The Python scripts in `tools/` and `test/` are local dev and test helpers, not a server. A Vercel Function couldn't serve the models anyway, since function responses are capped at 4.5 MB.
+
 ## Layout
 
 ```

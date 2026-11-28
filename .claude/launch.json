@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "docaligner",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["tools/serve.py", "--port", "8765"],
+      "port": 8765
+    },
+    {
+      "name": "docaligner-isolated",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["tools/serve.py", "--port", "8766", "--isolate"],
+      "port": 8766
+    }
+  ]
+}
